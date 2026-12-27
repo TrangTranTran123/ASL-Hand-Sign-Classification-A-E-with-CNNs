@@ -1,5 +1,3 @@
-# ASL-Hand-Sign-Classification-A-E-with-CNNs
-End-to-end PyTorch CNN that classifies 5 ASL hand signs (A–E). Trained from scratch, improved with controlled ablation experiments (BatchNorm, augmentation, dropout, L2), tested on an external group's data (71.6% acc, Macro AUC 0.948), with a live webcam demo.
 # ASL-Hand-Sign-Classification-A-E
 
 Classifying ASL hand signs A–E with PyTorch: an AlexNet-style CNN trained from scratch, three transfer-learning models (ResNet50, EfficientNet-B0, DenseNet121), three ensembles (averaging, voting, stacking), and a webcam demo. All models are tested on 148 photos taken by another group: best ensemble 97.97%, CNN from scratch 71.62%.
